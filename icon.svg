@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Multi-model council">
+  <g fill="none" stroke="#3E7BFA" stroke-width="1.9" stroke-linecap="round">
+    <path d="M10.6 10.4C15 10.4 16.6 18 21.4 18"/>
+    <path d="M10.6 18H21.4"/>
+    <path d="M10.6 25.6C15 25.6 16.6 18 21.4 18"/>
+  </g>
+  <g fill="#3E7BFA">
+    <circle cx="8" cy="10.4" r="2.5"/>
+    <circle cx="8" cy="18" r="2.5"/>
+    <circle cx="8" cy="25.6" r="2.5"/>
+  </g>
+  <rect x="22.5" y="12" width="7.5" height="12" rx="3.75" fill="#1F8A70"/>
+</svg>

@@ -1,0 +1,7 @@
+- insert:
+    - id: model-council
+      name: 'dsh-multi-model-council'
+      config:
+        auto: each-turn
+        maxMembers: 3
+        maxTokens: 800

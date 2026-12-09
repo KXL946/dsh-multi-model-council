@@ -1,0 +1,27 @@
+# 依赖
+node_modules/
+.pnpm-store/
+
+# 构建产物
+dist/
+*.tgz
+*.vsix
+
+# 本地发布工具（含私有索引与临时脚本）
+market/site/
+market/*.log
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*~
+
+# 临时
+*.bak
+*.bak.*
+tmp/
+temp/
